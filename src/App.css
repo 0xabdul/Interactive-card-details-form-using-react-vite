@@ -1,0 +1,483 @@
+.left{
+  height:100vh;
+  background-image:url('/bg-main-desktop.png');
+  background-repeat:no-repeat;
+  background-position:center;
+  background-size:cover;
+  width:50%;
+}
+.img-cont{
+  display: flex;
+  min-height:100vh;
+}
+.right{
+  width:50%;
+}
+.insight{
+  position: relative;
+}
+.card-logo{
+  position:absolute;
+  top:1rem;
+  left:1rem;
+}
+.card-fl{
+  display: grid;
+  grid-template-columns:1fr auto;
+}
+.text-img{
+  position:absolute;
+  top:7rem;
+  left:1rem;
+  line-height:2.5rem;
+  color:white;
+  font-size:0.9rem;
+}
+.back-img-text{
+  position: absolute;
+  top:5.7rem;
+  left:18.5rem;
+  font-size:1rem;
+  font-weight:500;
+  color:white;
+  letter-spacing:0.2rem;
+}
+.back-fl{
+  position: relative;
+  left:14%;
+}
+.card-img-cont{
+  position:absolute;
+  top:25%;
+  left:10%;
+  display: flex;
+  flex-direction: column;
+  gap:2rem;
+}
+.card-logo img{
+  height:2.3rem;
+}
+.card-front-img img{
+  height:13rem;
+  border-radius:0.5rem;
+  box-shadow: 0rem 0rem 1.5rem 0rem hsl(278, 68%, 11%);
+}
+.card-back-img img{
+  height:13rem;
+  border-radius:0.5rem;
+  box-shadow: 0rem 0rem 1.5rem 0rem hsl(278, 68%, 11%);
+}
+.card-name input{
+  height:2.3rem;
+  font-size:1.1rem;
+  padding:0.8rem;
+  width:23rem;
+  border-radius:0.5rem;
+  border:0.1rem solid hsl(212, 12%, 71%);
+  color:hsl(278, 68%, 11%);
+  font-weight:700;
+}
+.card-number input{
+  height:2.3rem;
+  font-size:1.1rem;
+  width:23rem;
+  padding:0.8rem;
+  border-radius:0.5rem;
+  border:0.1rem solid hsl(212, 12%, 71%);
+   font-weight:700;
+}
+.exp-fl{
+  display: flex;
+  gap:2rem;
+  line-height:2.5rem;
+  font-size:0.8rem;
+  letter-spacing:0.2rem;
+}
+.date-fl{
+  display: flex;
+  gap:1rem;
+}
+.expdate input{
+  height:2.3rem;
+  font-size:1.1rem;
+  width:5rem;
+  padding:0.5rem;
+  border-radius:0.5rem;
+  border:0.1rem solid hsl(212, 12%, 71%);
+}
+.cvc-name input{
+  height:2.3rem;
+  font-size:1.1rem;
+  width:10rem;
+  border-radius:0.5rem;
+  padding:0.5rem;
+  border:0.1rem solid hsl(212, 12%, 71%);
+}
+.confrim-btn button{
+  padding:1rem;
+  width:23rem;
+  border-style:none;
+  background-color:hsl(278, 68%, 11%);
+  color:white;
+  font-size:1rem;
+  border-radius:0.5rem;
+}
+.continue-btn button{
+  padding:1rem;
+  width:23rem;
+  border-style:none;
+  background-color:hsl(278, 68%, 11%);
+  color:white;
+  font-size:1rem;
+  border-radius:0.5rem;
+}
+.card-date-input.error{
+  gap:0.8rem;
+}
+.card-date-input{
+  display: flex;
+  flex-direction: column;
+  gap:2.5rem;
+}
+.card-date-input p{
+  margin:0;
+  line-height:2.5;
+}
+.container{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+}
+h1{
+  font-size:1.5rem;
+  font-weight:500;
+  position: fixed;
+}
+h2{
+  font-size:0.9rem;
+  font-weight:100;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  position: fixed;
+  top:41.5%;
+}
+h3{
+  font-size:0.9rem;
+  font-weight:100;
+  position:absolute;
+  top:3rem;
+  left:18rem;
+}
+.card-name,.card-number{
+  line-height:2.5rem;
+  font-size:0.7rem;
+  letter-spacing:0.2rem;
+  color:hsl(278, 68%, 11%);
+  font-weight:1000;
+}
+.expdate p{
+  color:hsl(278, 68%, 11%);
+  font-weight:1000;
+  font-size:0.7rem;
+}
+.cvc-name{
+  color:hsl(278, 68%, 11%);
+  font-weight:1000;
+  font-size:0.7rem;
+}
+button:hover{
+  background-color: blueviolet;
+  transition: all 0.5s ease;
+}
+button{
+  font-weight:800;
+}
+.name{
+  font-size:2rem;
+  letter-spacing:0.2rem;
+  color: hsl(278, 68%, 11%);
+  font-weight:500;
+}
+.dis{
+  color:hsl(212, 12%, 71%);
+  font-size: 1.1rem;
+}
+.thank-box{
+  display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+gap:3rem;
+}
+.thank-name{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap:0.5rem;
+}
+.fl{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+input::placeholder{
+  color:hsl(300, 1%, 74%);
+  font-size:1rem;
+  font-weight:700;
+}
+.name-data{
+  color:hsl(0, 100%, 66%);
+  font-weight:1000;
+  font-size:0.7rem;
+  letter-spacing:0.1rem;
+}
+.card-data{
+  color: hsl(0, 100%, 66%);
+   font-weight:1000;
+    font-size:0.7rem;
+    letter-spacing:0.1rem;
+}
+.ji{
+  color: hsl(0, 100%, 66%);
+   font-weight:1000;
+    font-size:0.7rem;
+    letter-spacing:0.1rem;
+}
+.csv-data{
+  color: hsl(0, 100%, 66%);
+   font-weight:1000;
+    font-size:0.7rem;
+    letter-spacing:0.1rem;
+}
+.hello{
+  color:hsl(0, 100%, 66%);
+  font-size:0.7rem;
+  font-weight:1000;
+  letter-spacing:0.1rem;
+}
+.expdate,.ph{
+  display: flex;
+  flex-direction: column;
+}
+@media (max-width:1000px) {
+.left{
+background-image: none;
+}
+.container{
+  background-image:url('/bg-main-mobile.png');
+  background-repeat: no-repeat;
+  background-size:cover;
+  background-position: top center;   
+  height:30vh;
+  display: flex;
+  align-items: center;
+  justify-content:center;
+  flex-direction: column;
+  gap:8rem;
+}
+.card-img-cont{
+  position:absolute;
+  display: flex;
+  flex-direction: column-reverse;
+  gap:0;
+  justify-content: center;
+  align-items: center;
+  top: 30%;   
+  left:50%;
+  transform: translate(-50%, -50%);
+}
+h2{
+  top:64%;
+  position: fixed;
+}
+  h3{
+  top:2.5rem;
+}
+.insight{
+  z-index:1;
+  top:-5.9rem
+}
+.back-fl{
+  left:20%;
+}
+.card-name input{
+  width:90vw;
+}
+.card-number input{
+  width:90vw;
+}
+.confrim-btn button{
+width:90vw;
+padding:1.2rem;
+}
+.continue-btn button{
+  width:90vw;
+padding:1.2rem;
+}
+.exp-fl input{
+  width:29vw;
+}
+.exp-fl,.date-fl{
+  gap:0.5rem;
+}
+}
+@media (max-width:540px) {
+  .card-front-img img{
+    height:12rem;
+     width:90vw;
+  }
+  .card-back-img img{
+    height:12rem;
+    width:90vw;
+  }
+  .back-img-text{
+    top:5.3rem;
+    left:17rem;
+  }
+.insight{
+  top:-5.4rem
+}
+.card-img-cont{
+  top:27%;
+}
+.text-img{
+  top:6rem;
+}
+h2{
+  top:63%;
+}
+h3{
+  left:17rem;
+}
+.back-img-text{
+  left:17rem;
+}
+.back-fl{
+  left:5%;
+}
+.card-date-input.error{
+  gap:0.4rem;
+}
+.card-date-input{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap:2rem;
+}
+.card-date-input p{
+  margin:0;
+  line-height:2.3;
+}
+}
+@media (max-width:380px) {
+  h3{
+    left:14rem;
+  }
+  .back-img-text{
+    left:14rem;
+  }
+  h1{
+    font-size:7vw;
+  }
+  .card-fl h2{
+   font-size:4vw;
+  }
+  .card-fl h3{
+     font-size:4vw;
+  }
+  .confrim-btn button{ 
+  width:91vw;
+}
+.continue-btn button{
+  width:91vw;
+}
+.exp-fl input{
+  width:28.5vw;
+}
+.name-data,.card-data,.csv-data,.hello{
+  font-size:3vw;
+}
+.card-date-input.error{
+  gap:0.4rem;
+}
+.card-date-input{
+  gap:1.9rem;
+}
+.card-date-input p{
+  line-height:2.1;
+}
+}
+@media (max-width:317px) {
+  h3{
+    left:10rem;
+  }
+  .back-img-text{
+    left:10rem;
+  }
+  .exp-fl input{
+  width:28vw;
+}
+.card-fl h2{
+   font-size:4.5vw;
+  }
+  .card-fl h3{
+     font-size:4.5vw;
+  }
+  .dis{
+    font-size:5.5vw;
+  }
+  .name{
+    font-size:10vw;
+  }
+  .card-date-input.error{
+  gap:0.6rem;
+}
+.card-date-input{
+  gap:1.5rem;
+}
+.card-date-input p{
+  line-height:1.9;
+}
+}
+@media (max-width:240px) {
+  h3{
+    left:8rem;
+  }
+  .back-img-text{
+    left:8rem;
+  }
+  .h3{
+    left:10rem;
+  }
+  .date-fl{
+    flex-direction:column;
+  }
+  .exp-fl{
+    flex-direction:column;
+  }
+  .exp-fl input{
+  width:90vw;
+}
+.name-data,.card-data,.csv-data,.hello{
+  font-size:4.5vw;
+}
+.card-date-input.error{
+  gap:0.1rem;
+}
+.card-date-input{
+  gap:1.8rem;
+}
+.card-date-input p{
+  line-height:2;
+}
+}
+@media (max-width:190px) {
+   h3{
+    left:5.5rem;
+  }
+  .back-img-text{
+    left:5.5rem;
+  }
+}
